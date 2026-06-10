@@ -1,0 +1,1169 @@
+{
+  "Cantique de Jean Racine, Op. 11 (Db major, 4/4)": {
+    "voices": {
+      "S": {
+        "range": "C#4–F#5 (61–78)",
+        "span_semitones": 17,
+        "tessitura_5_95": "C#4–F5",
+        "intervals_total": 138,
+        "repeat_pct": 28.3,
+        "step_pct_of_moving": 69.7,
+        "leap_pct_of_moving": 30.3,
+        "leap_breakdown": {
+          "3rd": 15,
+          "P4": 8,
+          "P5": 4,
+          "6th": 3
+        },
+        "up_vs_down": "44/55",
+        "slurred_note_pct": 0,
+        "n_notes": 145
+      },
+      "A": {
+        "range": "Bb3–B4 (58–71)",
+        "span_semitones": 13,
+        "tessitura_5_95": "C4–Bb4",
+        "intervals_total": 141,
+        "repeat_pct": 39,
+        "step_pct_of_moving": 70.9,
+        "leap_pct_of_moving": 29.1,
+        "leap_breakdown": {
+          "3rd": 12,
+          "P4": 5,
+          "TT": 5,
+          "P5": 3
+        },
+        "up_vs_down": "40/46",
+        "slurred_note_pct": 0,
+        "n_notes": 149
+      },
+      "T": {
+        "range": "Eb3–F#4 (51–66)",
+        "span_semitones": 15,
+        "tessitura_5_95": "F3–F4",
+        "intervals_total": 169,
+        "repeat_pct": 27.2,
+        "step_pct_of_moving": 75.6,
+        "leap_pct_of_moving": 24.4,
+        "leap_breakdown": {
+          "3rd": 17,
+          "P4": 8,
+          "P5": 3,
+          "6th": 2
+        },
+        "up_vs_down": "52/71",
+        "slurred_note_pct": 0,
+        "n_notes": 180
+      },
+      "B": {
+        "range": "F2–Bb3 (41–58)",
+        "span_semitones": 17,
+        "tessitura_5_95": "Ab2–Bb3",
+        "intervals_total": 181,
+        "repeat_pct": 28.7,
+        "step_pct_of_moving": 58.1,
+        "leap_pct_of_moving": 41.9,
+        "leap_breakdown": {
+          "3rd": 17,
+          "P4": 19,
+          "TT": 1,
+          "P5": 13,
+          "8ve": 4
+        },
+        "up_vs_down": "54/75",
+        "slurred_note_pct": 0,
+        "n_notes": 188
+      }
+    },
+    "pairs": {
+      "S-B": {
+        "moves": 127,
+        "contrary_pct": 28.3,
+        "oblique_pct": 48,
+        "similar_pct": 23.6,
+        "parallel_exact_pct_of_similar": 16.7,
+        "consecutive_P5": [],
+        "consecutive_P8": [],
+        "crossing_pct_of_samples": 0,
+        "avg_gap_semitones": 20.3,
+        "max_gap": 29,
+        "gap_over_octave_pct": 96.6
+      },
+      "S-A": {
+        "moves": 122,
+        "contrary_pct": 15.6,
+        "oblique_pct": 53.3,
+        "similar_pct": 31.1,
+        "parallel_exact_pct_of_similar": 26.3,
+        "consecutive_P5": [],
+        "consecutive_P8": [],
+        "crossing_pct_of_samples": 0,
+        "avg_gap_semitones": 5.3,
+        "max_gap": 12,
+        "gap_over_octave_pct": 0
+      },
+      "A-T": {
+        "moves": 127,
+        "contrary_pct": 25.2,
+        "oblique_pct": 51.2,
+        "similar_pct": 23.6,
+        "parallel_exact_pct_of_similar": 30,
+        "consecutive_P5": [],
+        "consecutive_P8": [],
+        "crossing_pct_of_samples": 2.5,
+        "avg_gap_semitones": 6.2,
+        "max_gap": 12,
+        "gap_over_octave_pct": 0
+      },
+      "T-B": {
+        "moves": 160,
+        "contrary_pct": 37.5,
+        "oblique_pct": 45,
+        "similar_pct": 17.5,
+        "parallel_exact_pct_of_similar": 14.3,
+        "consecutive_P5": [],
+        "consecutive_P8": [],
+        "crossing_pct_of_samples": 0,
+        "avg_gap_semitones": 8.3,
+        "max_gap": 19,
+        "gap_over_octave_pct": 12.1
+      }
+    },
+    "slices": {
+      "four_voice_slices": 148,
+      "chord_quality": {
+        "major": 24,
+        "minor": 31,
+        "dim": 2,
+        "aug": 2,
+        "sevenths": 51,
+        "other": 20,
+        "incomplete_or_unison": 18,
+        "unison_octave_slices": 0
+      },
+      "doubling": {
+        "rootPos": {
+          "root": 24,
+          "third": 8,
+          "fifth": 0
+        },
+        "firstInv": {
+          "root": 9,
+          "third": 4,
+          "fifth": 6
+        },
+        "secondInv": {
+          "root": 0,
+          "third": 1,
+          "fifth": 3
+        }
+      },
+      "homorhythm_pct_of_attacks": 56.3
+    },
+    "texture": {
+      "0_voices_pct": 8.9,
+      "1_voices_pct": 7.5,
+      "2_voices_pct": 14.2,
+      "3_voices_pct": 8.2,
+      "4_voices_pct": 61.2
+    }
+  },
+  "Requiem: Introit et Kyrie (D minor)": {
+    "voices": {
+      "S": {
+        "range": "D4–F#5 (62–78)",
+        "span_semitones": 16,
+        "tessitura_5_95": "D4–F5",
+        "intervals_total": 128,
+        "repeat_pct": 46.1,
+        "step_pct_of_moving": 46.4,
+        "leap_pct_of_moving": 53.6,
+        "leap_breakdown": {
+          "3rd": 18,
+          "P4": 17,
+          "TT": 2
+        },
+        "up_vs_down": "30/39",
+        "slurred_note_pct": 2.7,
+        "n_notes": 149
+      },
+      "A": {
+        "range": "A3–D5 (57–74)",
+        "span_semitones": 17,
+        "tessitura_5_95": "C4–C5",
+        "intervals_total": 105,
+        "repeat_pct": 57.1,
+        "step_pct_of_moving": 42.2,
+        "leap_pct_of_moving": 57.8,
+        "leap_breakdown": {
+          "3rd": 18,
+          "P4": 7,
+          "8ve": 1
+        },
+        "up_vs_down": "23/22",
+        "slurred_note_pct": 1.6,
+        "n_notes": 124
+      },
+      "T": {
+        "range": "D3–F#4 (50–66)",
+        "span_semitones": 16,
+        "tessitura_5_95": "D3–F4",
+        "intervals_total": 156,
+        "repeat_pct": 49.4,
+        "step_pct_of_moving": 49.4,
+        "leap_pct_of_moving": 50.6,
+        "leap_breakdown": {
+          "3rd": 26,
+          "P4": 14
+        },
+        "up_vs_down": "33/46",
+        "slurred_note_pct": 5.6,
+        "n_notes": 179
+      },
+      "B": {
+        "range": "A2–C4 (45–60)",
+        "span_semitones": 15,
+        "tessitura_5_95": "C3–Bb3",
+        "intervals_total": 95,
+        "repeat_pct": 65.3,
+        "step_pct_of_moving": 57.6,
+        "leap_pct_of_moving": 42.4,
+        "leap_breakdown": {
+          "3rd": 6,
+          "P4": 5,
+          "P5": 3
+        },
+        "up_vs_down": "17/16",
+        "slurred_note_pct": 2.7,
+        "n_notes": 112
+      }
+    },
+    "pairs": {
+      "S-B": {
+        "moves": 64,
+        "contrary_pct": 17.2,
+        "oblique_pct": 57.8,
+        "similar_pct": 25,
+        "parallel_exact_pct_of_similar": 43.8,
+        "consecutive_P5": [],
+        "consecutive_P8": ["80.25", "80.50", "81.00", "84.25", "84.50", "85.00"],
+        "crossing_pct_of_samples": 0,
+        "avg_gap_semitones": 15.3,
+        "max_gap": 24,
+        "gap_over_octave_pct": 64.7
+      },
+      "S-A": {
+        "moves": 70,
+        "contrary_pct": 15.7,
+        "oblique_pct": 28.6,
+        "similar_pct": 55.7,
+        "parallel_exact_pct_of_similar": 53.8,
+        "consecutive_P5": [],
+        "consecutive_P8": [],
+        "crossing_pct_of_samples": 0,
+        "avg_gap_semitones": 3.4,
+        "max_gap": 12,
+        "gap_over_octave_pct": 0
+      },
+      "A-T": {
+        "moves": 66,
+        "contrary_pct": 12.1,
+        "oblique_pct": 31.8,
+        "similar_pct": 56.1,
+        "parallel_exact_pct_of_similar": 54.1,
+        "consecutive_P5": ["67.00"],
+        "consecutive_P8": [
+          "62.50",
+          "63.00",
+          "63.50",
+          "64.00",
+          "64.50",
+          "65.00",
+          "65.50",
+          "80.50",
+          "81.00",
+          "84.25",
+          "84.50",
+          "85.00"
+        ],
+        "crossing_pct_of_samples": 0.8,
+        "avg_gap_semitones": 6.7,
+        "max_gap": 12,
+        "gap_over_octave_pct": 0
+      },
+      "T-B": {
+        "moves": 59,
+        "contrary_pct": 10.2,
+        "oblique_pct": 55.9,
+        "similar_pct": 33.9,
+        "parallel_exact_pct_of_similar": 35,
+        "consecutive_P5": [],
+        "consecutive_P8": [],
+        "crossing_pct_of_samples": 0,
+        "avg_gap_semitones": 5.5,
+        "max_gap": 12,
+        "gap_over_octave_pct": 0
+      }
+    },
+    "slices": {
+      "four_voice_slices": 116,
+      "chord_quality": {
+        "major": 29,
+        "minor": 22,
+        "dim": 0,
+        "aug": 11,
+        "sevenths": 11,
+        "other": 11,
+        "incomplete_or_unison": 32,
+        "unison_octave_slices": 12
+      },
+      "doubling": {
+        "rootPos": {
+          "root": 7,
+          "third": 1,
+          "fifth": 2
+        },
+        "firstInv": {
+          "root": 10,
+          "third": 15,
+          "fifth": 4
+        },
+        "secondInv": {
+          "root": 1,
+          "third": 3,
+          "fifth": 8
+        }
+      },
+      "homorhythm_pct_of_attacks": 53.7
+    },
+    "texture": {
+      "0_voices_pct": 25.6,
+      "1_voices_pct": 26.4,
+      "2_voices_pct": 0,
+      "3_voices_pct": 5,
+      "4_voices_pct": 43.1
+    }
+  },
+  "Requiem: Offertoire (B minor)": {
+    "voices": {
+      "S": {
+        "range": "F#4–F#5 (66–78)",
+        "span_semitones": 12,
+        "tessitura_5_95": "G4–F#5",
+        "intervals_total": 70,
+        "repeat_pct": 24.3,
+        "step_pct_of_moving": 83,
+        "leap_pct_of_moving": 17,
+        "leap_breakdown": {
+          "3rd": 6,
+          "P4": 3
+        },
+        "up_vs_down": "28/25",
+        "slurred_note_pct": 26,
+        "n_notes": 73
+      },
+      "A": {
+        "range": "B3–E5 (59–76)",
+        "span_semitones": 17,
+        "tessitura_5_95": "C#4–B4",
+        "intervals_total": 183,
+        "repeat_pct": 15.8,
+        "step_pct_of_moving": 81.2,
+        "leap_pct_of_moving": 18.8,
+        "leap_breakdown": {
+          "3rd": 19,
+          "P4": 7,
+          "P5": 3
+        },
+        "up_vs_down": "73/81",
+        "slurred_note_pct": 20,
+        "n_notes": 195
+      },
+      "T": {
+        "range": "E3–Ab4 (52–68)",
+        "span_semitones": 16,
+        "tessitura_5_95": "G3–F#4",
+        "intervals_total": 176,
+        "repeat_pct": 16.5,
+        "step_pct_of_moving": 78.9,
+        "leap_pct_of_moving": 21.1,
+        "leap_breakdown": {
+          "3rd": 20,
+          "P4": 5,
+          "TT": 2,
+          "P5": 4
+        },
+        "up_vs_down": "70/77",
+        "slurred_note_pct": 20.9,
+        "n_notes": 187
+      },
+      "B": {
+        "range": "B2–B3 (47–59)",
+        "span_semitones": 12,
+        "tessitura_5_95": "B2–A3",
+        "intervals_total": 89,
+        "repeat_pct": 16.9,
+        "step_pct_of_moving": 71.6,
+        "leap_pct_of_moving": 28.4,
+        "leap_breakdown": {
+          "3rd": 13,
+          "P4": 6,
+          "P5": 2
+        },
+        "up_vs_down": "38/36",
+        "slurred_note_pct": 25.8,
+        "n_notes": 97
+      }
+    },
+    "pairs": {
+      "S-B": {
+        "moves": 70,
+        "contrary_pct": 18.6,
+        "oblique_pct": 68.6,
+        "similar_pct": 12.9,
+        "parallel_exact_pct_of_similar": 66.7,
+        "consecutive_P5": ["81.50"],
+        "consecutive_P8": [],
+        "crossing_pct_of_samples": 0,
+        "avg_gap_semitones": 18.7,
+        "max_gap": 28,
+        "gap_over_octave_pct": 92.7
+      },
+      "S-A": {
+        "moves": 83,
+        "contrary_pct": 12,
+        "oblique_pct": 55.4,
+        "similar_pct": 32.5,
+        "parallel_exact_pct_of_similar": 59.3,
+        "consecutive_P5": ["80.00"],
+        "consecutive_P8": [],
+        "crossing_pct_of_samples": 0,
+        "avg_gap_semitones": 5,
+        "max_gap": 10,
+        "gap_over_octave_pct": 0
+      },
+      "A-T": {
+        "moves": 188,
+        "contrary_pct": 14.4,
+        "oblique_pct": 41,
+        "similar_pct": 44.7,
+        "parallel_exact_pct_of_similar": 38.1,
+        "consecutive_P5": [],
+        "consecutive_P8": [],
+        "crossing_pct_of_samples": 5,
+        "avg_gap_semitones": 4.9,
+        "max_gap": 14,
+        "gap_over_octave_pct": 0.5
+      },
+      "T-B": {
+        "moves": 104,
+        "contrary_pct": 30.8,
+        "oblique_pct": 48.1,
+        "similar_pct": 21.2,
+        "parallel_exact_pct_of_similar": 45.5,
+        "consecutive_P5": ["81.88"],
+        "consecutive_P8": [],
+        "crossing_pct_of_samples": 0,
+        "avg_gap_semitones": 8.6,
+        "max_gap": 17,
+        "gap_over_octave_pct": 16.9
+      }
+    },
+    "slices": {
+      "four_voice_slices": 91,
+      "chord_quality": {
+        "major": 19,
+        "minor": 11,
+        "dim": 1,
+        "aug": 1,
+        "sevenths": 24,
+        "other": 23,
+        "incomplete_or_unison": 12,
+        "unison_octave_slices": 0
+      },
+      "doubling": {
+        "rootPos": {
+          "root": 13,
+          "third": 0,
+          "fifth": 2
+        },
+        "firstInv": {
+          "root": 1,
+          "third": 3,
+          "fifth": 1
+        },
+        "secondInv": {
+          "root": 1,
+          "third": 3,
+          "fifth": 6
+        }
+      },
+      "homorhythm_pct_of_attacks": 26.9
+    },
+    "texture": {
+      "0_voices_pct": 52.7,
+      "1_voices_pct": 2.4,
+      "2_voices_pct": 18.5,
+      "3_voices_pct": 9.1,
+      "4_voices_pct": 17.3
+    }
+  },
+  "Requiem: Sanctus (Eb major) [T = unison men's line; B doubles T in unison]": {
+    "voices": {
+      "S": {
+        "range": "G4–G5 (67–79)",
+        "span_semitones": 12,
+        "tessitura_5_95": "G4–E5",
+        "intervals_total": 63,
+        "repeat_pct": 17.5,
+        "step_pct_of_moving": 80.8,
+        "leap_pct_of_moving": 19.2,
+        "leap_breakdown": {
+          "3rd": 7,
+          "P4": 1,
+          "P5": 2
+        },
+        "up_vs_down": "30/22",
+        "slurred_note_pct": 15.3,
+        "n_notes": 72
+      },
+      "T": {
+        "range": "G3–Eb4 (55–63)",
+        "span_semitones": 8,
+        "tessitura_5_95": "Ab3–Eb4",
+        "intervals_total": 43,
+        "repeat_pct": 18.6,
+        "step_pct_of_moving": 80,
+        "leap_pct_of_moving": 20,
+        "leap_breakdown": {
+          "3rd": 4,
+          "P4": 1,
+          "P5": 2
+        },
+        "up_vs_down": "20/15",
+        "slurred_note_pct": 10,
+        "n_notes": 50
+      }
+    },
+    "pairs": {},
+    "slices": {
+      "four_voice_slices": 0,
+      "chord_quality": {
+        "major": 0,
+        "minor": 0,
+        "dim": 0,
+        "aug": 0,
+        "sevenths": 0,
+        "other": 0,
+        "incomplete_or_unison": 0,
+        "unison_octave_slices": 0
+      },
+      "doubling": {
+        "rootPos": {
+          "root": 0,
+          "third": 0,
+          "fifth": 0
+        },
+        "firstInv": {
+          "root": 0,
+          "third": 0,
+          "fifth": 0
+        },
+        "secondInv": {
+          "root": 0,
+          "third": 0,
+          "fifth": 0
+        }
+      },
+      "homorhythm_pct_of_attacks": 0
+    },
+    "texture": {
+      "0_voices_pct": 3.1,
+      "1_voices_pct": 86.4,
+      "2_voices_pct": 10.5,
+      "3_voices_pct": 0,
+      "4_voices_pct": 0
+    }
+  },
+  "Requiem: Agnus Dei (F major)": {
+    "voices": {
+      "S": {
+        "range": "D4–F5 (62–77)",
+        "span_semitones": 15,
+        "tessitura_5_95": "E4–Eb5",
+        "intervals_total": 98,
+        "repeat_pct": 39.8,
+        "step_pct_of_moving": 66.1,
+        "leap_pct_of_moving": 33.9,
+        "leap_breakdown": {
+          "3rd": 18,
+          "P4": 1,
+          "6th": 1
+        },
+        "up_vs_down": "30/29",
+        "slurred_note_pct": 7.3,
+        "n_notes": 110
+      },
+      "A": {
+        "range": "A3–C5 (57–72)",
+        "span_semitones": 15,
+        "tessitura_5_95": "B3–A4",
+        "intervals_total": 94,
+        "repeat_pct": 54.3,
+        "step_pct_of_moving": 86,
+        "leap_pct_of_moving": 14,
+        "leap_breakdown": {
+          "3rd": 2,
+          "P5": 2,
+          "6th": 2
+        },
+        "up_vs_down": "19/24",
+        "slurred_note_pct": 3.8,
+        "n_notes": 106
+      },
+      "T": {
+        "range": "F3–F4 (53–65)",
+        "span_semitones": 12,
+        "tessitura_5_95": "Ab3–F4",
+        "intervals_total": 155,
+        "repeat_pct": 40,
+        "step_pct_of_moving": 81.7,
+        "leap_pct_of_moving": 18.3,
+        "leap_breakdown": {
+          "3rd": 14,
+          "P4": 2,
+          "P5": 1
+        },
+        "up_vs_down": "45/48",
+        "slurred_note_pct": 10,
+        "n_notes": 170
+      },
+      "B": {
+        "range": "B2–C#4 (47–61)",
+        "span_semitones": 14,
+        "tessitura_5_95": "C3–C4",
+        "intervals_total": 92,
+        "repeat_pct": 55.4,
+        "step_pct_of_moving": 80.5,
+        "leap_pct_of_moving": 19.5,
+        "leap_breakdown": {
+          "3rd": 3,
+          "P4": 3,
+          "P5": 1,
+          "6th": 1
+        },
+        "up_vs_down": "22/19",
+        "slurred_note_pct": 1.9,
+        "n_notes": 104
+      }
+    },
+    "pairs": {
+      "S-B": {
+        "moves": 85,
+        "contrary_pct": 12.9,
+        "oblique_pct": 67.1,
+        "similar_pct": 20,
+        "parallel_exact_pct_of_similar": 41.2,
+        "consecutive_P5": [],
+        "consecutive_P8": ["64.00", "65.25"],
+        "crossing_pct_of_samples": 0,
+        "avg_gap_semitones": 15.5,
+        "max_gap": 21,
+        "gap_over_octave_pct": 80.4
+      },
+      "S-A": {
+        "moves": 83,
+        "contrary_pct": 8.4,
+        "oblique_pct": 57.8,
+        "similar_pct": 33.7,
+        "parallel_exact_pct_of_similar": 60.7,
+        "consecutive_P5": [],
+        "consecutive_P8": [],
+        "crossing_pct_of_samples": 0,
+        "avg_gap_semitones": 4.8,
+        "max_gap": 12,
+        "gap_over_octave_pct": 0
+      },
+      "A-T": {
+        "moves": 76,
+        "contrary_pct": 15.8,
+        "oblique_pct": 56.6,
+        "similar_pct": 27.6,
+        "parallel_exact_pct_of_similar": 38.1,
+        "consecutive_P5": [],
+        "consecutive_P8": [],
+        "crossing_pct_of_samples": 0,
+        "avg_gap_semitones": 4.2,
+        "max_gap": 10,
+        "gap_over_octave_pct": 0
+      },
+      "T-B": {
+        "moves": 78,
+        "contrary_pct": 11.5,
+        "oblique_pct": 66.7,
+        "similar_pct": 21.8,
+        "parallel_exact_pct_of_similar": 17.6,
+        "consecutive_P5": [],
+        "consecutive_P8": [],
+        "crossing_pct_of_samples": 0,
+        "avg_gap_semitones": 6.4,
+        "max_gap": 12,
+        "gap_over_octave_pct": 0
+      }
+    },
+    "slices": {
+      "four_voice_slices": 113,
+      "chord_quality": {
+        "major": 29,
+        "minor": 20,
+        "dim": 1,
+        "aug": 0,
+        "sevenths": 18,
+        "other": 11,
+        "incomplete_or_unison": 34,
+        "unison_octave_slices": 0
+      },
+      "doubling": {
+        "rootPos": {
+          "root": 18,
+          "third": 1,
+          "fifth": 1
+        },
+        "firstInv": {
+          "root": 2,
+          "third": 10,
+          "fifth": 0
+        },
+        "secondInv": {
+          "root": 2,
+          "third": 0,
+          "fifth": 15
+        }
+      },
+      "homorhythm_pct_of_attacks": 55.9
+    },
+    "texture": {
+      "0_voices_pct": 16.1,
+      "1_voices_pct": 28.8,
+      "2_voices_pct": 0,
+      "3_voices_pct": 0,
+      "4_voices_pct": 55.1
+    }
+  },
+  "Requiem: Libera me (D minor)": {
+    "voices": {
+      "S": {
+        "range": "D4–F5 (62–77)",
+        "span_semitones": 15,
+        "tessitura_5_95": "D4–D5",
+        "intervals_total": 156,
+        "repeat_pct": 39.7,
+        "step_pct_of_moving": 73.4,
+        "leap_pct_of_moving": 26.6,
+        "leap_breakdown": {
+          "3rd": 13,
+          "P4": 4,
+          "P5": 3,
+          "6th": 1,
+          "7th": 2,
+          "8ve": 2
+        },
+        "up_vs_down": "44/50",
+        "slurred_note_pct": 4.3,
+        "n_notes": 164
+      },
+      "A": {
+        "range": "A3–D5 (57–74)",
+        "span_semitones": 17,
+        "tessitura_5_95": "B3–C5",
+        "intervals_total": 157,
+        "repeat_pct": 45.9,
+        "step_pct_of_moving": 82.4,
+        "leap_pct_of_moving": 17.6,
+        "leap_breakdown": {
+          "3rd": 6,
+          "P4": 1,
+          "P5": 3,
+          "6th": 1,
+          "7th": 2,
+          "8ve": 2
+        },
+        "up_vs_down": "41/44",
+        "slurred_note_pct": 4.2,
+        "n_notes": 165
+      },
+      "T": {
+        "range": "D3–F#4 (50–66)",
+        "span_semitones": 16,
+        "tessitura_5_95": "D3–F4",
+        "intervals_total": 154,
+        "repeat_pct": 36.4,
+        "step_pct_of_moving": 77.6,
+        "leap_pct_of_moving": 22.4,
+        "leap_breakdown": {
+          "3rd": 7,
+          "P4": 4,
+          "TT": 1,
+          "P5": 3,
+          "6th": 2,
+          "7th": 3,
+          "8ve": 2
+        },
+        "up_vs_down": "46/52",
+        "slurred_note_pct": 6.8,
+        "n_notes": 162
+      },
+      "B": {
+        "range": "A2–D4 (45–62)",
+        "span_semitones": 17,
+        "tessitura_5_95": "A2–C#4",
+        "intervals_total": 152,
+        "repeat_pct": 50,
+        "step_pct_of_moving": 75,
+        "leap_pct_of_moving": 25,
+        "leap_breakdown": {
+          "3rd": 7,
+          "P4": 3,
+          "P5": 4,
+          "6th": 1,
+          "7th": 2,
+          "8ve": 2
+        },
+        "up_vs_down": "34/42",
+        "slurred_note_pct": 4.4,
+        "n_notes": 160
+      }
+    },
+    "pairs": {
+      "S-B": {
+        "moves": 110,
+        "contrary_pct": 10,
+        "oblique_pct": 42.7,
+        "similar_pct": 47.3,
+        "parallel_exact_pct_of_similar": 84.6,
+        "consecutive_P5": [],
+        "consecutive_P8": [
+          "107.38",
+          "108.00",
+          "108.50",
+          "109.00",
+          "111.00",
+          "111.25",
+          "111.50",
+          "112.00",
+          "112.50",
+          "115.50",
+          "116.00",
+          "116.25",
+          "116.50",
+          "117.00",
+          "118.00",
+          "118.25",
+          "120.00",
+          "120.50",
+          "123.00",
+          "123.25",
+          "123.50",
+          "125.00",
+          "125.25",
+          "125.50",
+          "127.00",
+          "127.25",
+          "127.50",
+          "129.00",
+          "130.00",
+          "130.50",
+          "131.38",
+          "132.25",
+          "132.50",
+          "134.00",
+          "134.25",
+          "134.50",
+          "135.25",
+          "135.50",
+          "136.50"
+        ],
+        "crossing_pct_of_samples": 0,
+        "avg_gap_semitones": 14.1,
+        "max_gap": 24,
+        "gap_over_octave_pct": 47.9
+      },
+      "S-A": {
+        "moves": 113,
+        "contrary_pct": 9.7,
+        "oblique_pct": 38.1,
+        "similar_pct": 52.2,
+        "parallel_exact_pct_of_similar": 81.4,
+        "consecutive_P5": [],
+        "consecutive_P8": [],
+        "crossing_pct_of_samples": 0,
+        "avg_gap_semitones": 3.3,
+        "max_gap": 12,
+        "gap_over_octave_pct": 0
+      },
+      "A-T": {
+        "moves": 108,
+        "contrary_pct": 6.5,
+        "oblique_pct": 29.6,
+        "similar_pct": 63.9,
+        "parallel_exact_pct_of_similar": 72.5,
+        "consecutive_P5": [],
+        "consecutive_P8": [
+          "107.38",
+          "108.00",
+          "108.50",
+          "109.00",
+          "111.00",
+          "111.25",
+          "111.50",
+          "112.00",
+          "112.50",
+          "115.50",
+          "116.00",
+          "116.25",
+          "116.50",
+          "117.00",
+          "118.00",
+          "118.25",
+          "120.00",
+          "120.50",
+          "123.00",
+          "123.25",
+          "123.50",
+          "125.00",
+          "125.25",
+          "125.50",
+          "127.00",
+          "127.25",
+          "127.50",
+          "129.00",
+          "130.00",
+          "130.50",
+          "131.38",
+          "132.25",
+          "132.50",
+          "134.00",
+          "134.25",
+          "134.50",
+          "135.25",
+          "135.50",
+          "136.50"
+        ],
+        "crossing_pct_of_samples": 0,
+        "avg_gap_semitones": 8,
+        "max_gap": 12,
+        "gap_over_octave_pct": 0
+      },
+      "T-B": {
+        "moves": 108,
+        "contrary_pct": 12,
+        "oblique_pct": 37,
+        "similar_pct": 50.9,
+        "parallel_exact_pct_of_similar": 85.5,
+        "consecutive_P5": ["42.00"],
+        "consecutive_P8": [],
+        "crossing_pct_of_samples": 0,
+        "avg_gap_semitones": 3,
+        "max_gap": 12,
+        "gap_over_octave_pct": 0
+      }
+    },
+    "slices": {
+      "four_voice_slices": 172,
+      "chord_quality": {
+        "major": 18,
+        "minor": 24,
+        "dim": 0,
+        "aug": 1,
+        "sevenths": 24,
+        "other": 23,
+        "incomplete_or_unison": 82,
+        "unison_octave_slices": 64
+      },
+      "doubling": {
+        "rootPos": {
+          "root": 19,
+          "third": 3,
+          "fifth": 1
+        },
+        "firstInv": {
+          "root": 5,
+          "third": 1,
+          "fifth": 6
+        },
+        "secondInv": {
+          "root": 6,
+          "third": 0,
+          "fifth": 1
+        }
+      },
+      "homorhythm_pct_of_attacks": 82.8
+    },
+    "texture": {
+      "0_voices_pct": 9.7,
+      "1_voices_pct": 0,
+      "2_voices_pct": 4.8,
+      "3_voices_pct": 1.3,
+      "4_voices_pct": 84.2
+    }
+  },
+  "Requiem: In Paradisum (D major)": {
+    "voices": {
+      "S": {
+        "range": "E4–F#5 (64–78)",
+        "span_semitones": 14,
+        "tessitura_5_95": "F#4–E5",
+        "intervals_total": 99,
+        "repeat_pct": 44.4,
+        "step_pct_of_moving": 45.5,
+        "leap_pct_of_moving": 54.5,
+        "leap_breakdown": {
+          "3rd": 12,
+          "P4": 15,
+          "TT": 1,
+          "6th": 2
+        },
+        "up_vs_down": "30/25",
+        "slurred_note_pct": 5.6,
+        "n_notes": 108
+      },
+      "A": {
+        "range": "B3–F#4 (59–66)",
+        "span_semitones": 7,
+        "tessitura_5_95": "B3–F#4",
+        "intervals_total": 13,
+        "repeat_pct": 38.5,
+        "step_pct_of_moving": 62.5,
+        "leap_pct_of_moving": 37.5,
+        "leap_breakdown": {
+          "3rd": 3
+        },
+        "up_vs_down": "3/5",
+        "slurred_note_pct": 5.9,
+        "n_notes": 17
+      },
+      "T": {
+        "range": "A3–A4 (57–69)",
+        "span_semitones": 12,
+        "tessitura_5_95": "A3–A4",
+        "intervals_total": 11,
+        "repeat_pct": 54.5,
+        "step_pct_of_moving": 20,
+        "leap_pct_of_moving": 80,
+        "leap_breakdown": {
+          "3rd": 4
+        },
+        "up_vs_down": "3/2",
+        "slurred_note_pct": 6.7,
+        "n_notes": 15
+      },
+      "B": {
+        "range": "D3–D4 (50–62)",
+        "span_semitones": 12,
+        "tessitura_5_95": "D3–D4",
+        "intervals_total": 11,
+        "repeat_pct": 72.7,
+        "step_pct_of_moving": 66.7,
+        "leap_pct_of_moving": 33.3,
+        "leap_breakdown": {
+          "P4": 1
+        },
+        "up_vs_down": "1/2",
+        "slurred_note_pct": 0,
+        "n_notes": 15
+      }
+    },
+    "pairs": {
+      "S-B": {
+        "moves": 6,
+        "contrary_pct": 0,
+        "oblique_pct": 100,
+        "similar_pct": 0,
+        "parallel_exact_pct_of_similar": 0,
+        "consecutive_P5": [],
+        "consecutive_P8": [],
+        "crossing_pct_of_samples": 0,
+        "avg_gap_semitones": 14.8,
+        "max_gap": 24,
+        "gap_over_octave_pct": 66.7
+      },
+      "S-A": {
+        "moves": 8,
+        "contrary_pct": 37.5,
+        "oblique_pct": 62.5,
+        "similar_pct": 0,
+        "parallel_exact_pct_of_similar": 0,
+        "consecutive_P5": [],
+        "consecutive_P8": [],
+        "crossing_pct_of_samples": 0,
+        "avg_gap_semitones": 5.4,
+        "max_gap": 15,
+        "gap_over_octave_pct": 5
+      },
+      "A-T": {
+        "moves": 10,
+        "contrary_pct": 20,
+        "oblique_pct": 40,
+        "similar_pct": 40,
+        "parallel_exact_pct_of_similar": 75,
+        "consecutive_P5": [],
+        "consecutive_P8": [],
+        "crossing_pct_of_samples": 56.3,
+        "avg_gap_semitones": -2.1,
+        "max_gap": 5,
+        "gap_over_octave_pct": 0
+      },
+      "T-B": {
+        "moves": 9,
+        "contrary_pct": 33.3,
+        "oblique_pct": 66.7,
+        "similar_pct": 0,
+        "parallel_exact_pct_of_similar": 0,
+        "consecutive_P5": [],
+        "consecutive_P8": [],
+        "crossing_pct_of_samples": 6.7,
+        "avg_gap_semitones": 11.9,
+        "max_gap": 19,
+        "gap_over_octave_pct": 60
+      }
+    },
+    "slices": {
+      "four_voice_slices": 17,
+      "chord_quality": {
+        "major": 8,
+        "minor": 4,
+        "dim": 0,
+        "aug": 0,
+        "sevenths": 2,
+        "other": 0,
+        "incomplete_or_unison": 3,
+        "unison_octave_slices": 0
+      },
+      "doubling": {
+        "rootPos": {
+          "root": 7,
+          "third": 0,
+          "fifth": 0
+        },
+        "firstInv": {
+          "root": 2,
+          "third": 3,
+          "fifth": 0
+        },
+        "secondInv": {
+          "root": 0,
+          "third": 0,
+          "fifth": 0
+        }
+      },
+      "homorhythm_pct_of_attacks": 8.8
+    },
+    "texture": {
+      "0_voices_pct": 9.3,
+      "1_voices_pct": 65,
+      "2_voices_pct": 0.6,
+      "3_voices_pct": 1.7,
+      "4_voices_pct": 23.4
+    }
+  }
+}

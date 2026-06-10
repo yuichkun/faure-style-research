@@ -1,0 +1,157 @@
+:root {
+  --paper: #faf6ee;
+  --paper-deep: #f3ecdd;
+  --ink: #2a2520;
+  --ink-soft: #5b5246;
+  --accent: #7a5c2e;
+  --accent-soft: #b39660;
+  --rule: #d8cdb8;
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Georgia", serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.75;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse at top, rgba(255, 255, 255, 0.55), transparent 60%), var(--paper);
+}
+
+#app {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 6rem;
+}
+
+header.title-block {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+header.title-block .epigraph {
+  font-style: italic;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+}
+
+header.title-block h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  margin: 0.4rem 0 0.2rem;
+}
+
+header.title-block .subtitle {
+  font-size: 1.05rem;
+  color: var(--ink-soft);
+  letter-spacing: 0.12em;
+}
+
+header.title-block .rule {
+  width: 120px;
+  height: 1px;
+  background: var(--accent-soft);
+  margin: 1.2rem auto 0;
+}
+
+section {
+  margin-top: 3rem;
+}
+
+section > h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  color: var(--accent);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 0.4rem;
+}
+
+.score-sheet {
+  background: #fffdf8;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  box-shadow: 0 2px 14px rgba(60, 45, 20, 0.07);
+  padding: 1.5rem 1rem;
+  overflow-x: auto;
+}
+
+.audio-controls {
+  margin-top: 1rem;
+  background: var(--paper-deep);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  padding: 0.75rem 1rem;
+}
+
+.audio-hint {
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  margin-top: 0.5rem;
+}
+
+.analysis-item {
+  border-left: 3px solid var(--accent-soft);
+  background: #fffdf8;
+  border-radius: 0 4px 4px 0;
+  padding: 0.8rem 1.1rem;
+  margin: 0.9rem 0;
+}
+
+.analysis-item .bars {
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.05em;
+  font-size: 0.95rem;
+}
+
+.analysis-item .rn {
+  font-family: "Georgia", serif;
+  font-style: italic;
+  color: var(--ink);
+  margin: 0.25rem 0;
+  font-size: 0.98rem;
+}
+
+.analysis-item .comment {
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+.essay {
+  background: #fffdf8;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  padding: 1.5rem 2rem;
+  font-size: 0.97rem;
+}
+
+.essay h3 {
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  margin-top: 1.6em;
+}
+
+.essay h3:first-child {
+  margin-top: 0;
+}
+
+footer.colophon {
+  margin-top: 4rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  letter-spacing: 0.06em;
+}
+
+/* abcjs note highlight during playback */
+.abcjs-note-playing {
+  fill: #a0522d;
+  stroke: #a0522d;
+}
